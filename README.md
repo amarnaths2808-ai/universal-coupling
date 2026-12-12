@@ -43,3 +43,5 @@ A universal coupling works on the principle of transmitting rotary motion betwee
 
 **9. RESULT:**
 Thus, the universal coupling assembly was successfully completed, and its construction and working were studied.
+<img width="1910" height="1012" alt="image" src="https://github.com/user-attachments/assets/1d8ede98-6622-4d38-91df-4d7a0e8ddd4d" />
+
