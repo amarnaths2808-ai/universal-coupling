@@ -4,6 +4,10 @@
 **1. AIM:**
 To assemble the different components of a universal coupling and study its construction and working.
 
+**NAME:** S.AMARNATH
+
+**REG NO:** 212224250001
+
 **2. APPARATUS REQUIRED:**
 1. Universal coupling components
 2. Spanner
